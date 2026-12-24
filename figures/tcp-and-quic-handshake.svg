@@ -6,71 +6,94 @@
     </marker>
   </defs>
 
-  <path d="M800 20 V1020" stroke="#999" stroke-width="3" stroke-dasharray="10 10"/>
+  <path d="M808 20 V1020" stroke="#999" stroke-width="3" stroke-dasharray="10 10"/>
 
-  <g text-anchor="middle">
-    <text x="360" y="68" font-size="52" font-weight="bold">TCP と TLS 1.3</text>
-    <text x="1160" y="68" font-size="52" font-weight="bold">QUIC</text>
-    <text x="120" y="138" font-size="40">クライアント</text>
-    <text x="540" y="138" font-size="40">サーバ</text>
-    <text x="920" y="138" font-size="40">クライアント</text>
-    <text x="1340" y="138" font-size="40">サーバ</text>
+  <g transform="translate(36 0)">
+    <g text-anchor="middle">
+      <text x="360" y="68" font-size="52" font-weight="bold">TCP と TLS 1.3</text>
+      <text x="120" y="138" font-size="40">クライアント</text>
+      <text x="540" y="138" font-size="40">サーバ</text>
+    </g>
+
+    <g stroke="#111" stroke-width="4">
+      <path d="M100 160 V930"/>
+      <path d="M540 160 V930"/>
+    </g>
+
+    <g stroke="#111" stroke-width="5" marker-end="url(#a)">
+      <path d="M104 200 L534 292"/>
+      <path d="M536 312 L106 404"/>
+      <path d="M104 450 L534 542"/>
+      <path d="M536 562 L106 654"/>
+      <path d="M104 700 L534 792"/>
+      <path d="M536 812 L106 904"/>
+    </g>
+
+    <g text-anchor="middle" font-size="36">
+      <text transform="translate(320 246) rotate(12)" y="-14">SYN</text>
+      <text transform="translate(320 358) rotate(-12)" y="-14">SYN-ACK</text>
+      <text transform="translate(320 496) rotate(12)" y="-14">ACK と TLS の開始</text>
+      <text transform="translate(320 608) rotate(-12)" y="-14">TLS の返事</text>
+      <text transform="translate(320 746) rotate(12)" y="-14">リクエスト</text>
+      <text transform="translate(320 858) rotate(-12)" y="-14">レスポンス</text>
+    </g>
+
+    <g fill="none" stroke="#111" stroke-width="4">
+      <path d="M568 200 H584 V404 H568"/>
+      <path d="M568 450 H584 V654 H568"/>
+      <path d="M568 700 H584 V904 H568"/>
+    </g>
+
+    <g font-size="42" font-weight="bold">
+      <text x="604" y="298">接続</text>
+      <text x="604" y="338" font-size="34" font-weight="normal">1往復</text>
+      <text x="604" y="548">暗号化</text>
+      <text x="604" y="588" font-size="34" font-weight="normal">1往復</text>
+      <text x="604" y="798">頼む</text>
+      <text x="604" y="838" font-size="34" font-weight="normal">1往復</text>
+    </g>
+
+    <text x="320" y="1000" font-size="40" text-anchor="middle">返事まで 3往復</text>
   </g>
 
-  <g stroke="#111" stroke-width="4">
-    <path d="M100 160 V930"/>
-    <path d="M540 160 V930"/>
-    <path d="M900 160 V690"/>
-    <path d="M1340 160 V690"/>
-  </g>
+  <g transform="translate(44 0)">
+    <g text-anchor="middle">
+      <text x="1160" y="68" font-size="52" font-weight="bold">QUIC</text>
+      <text x="920" y="138" font-size="40">クライアント</text>
+      <text x="1340" y="138" font-size="40">サーバ</text>
+    </g>
 
-  <g stroke="#111" stroke-width="5" marker-end="url(#a)">
-    <path d="M104 200 L534 292"/>
-    <path d="M536 312 L106 404"/>
-    <path d="M104 450 L534 542"/>
-    <path d="M536 562 L106 654"/>
-    <path d="M104 700 L534 792"/>
-    <path d="M536 812 L106 904"/>
-    <path d="M904 200 L1334 292"/>
-    <path d="M1336 312 L906 404"/>
-    <path d="M904 450 L1334 542"/>
-    <path d="M1336 562 L906 654"/>
-  </g>
+    <g stroke="#111" stroke-width="4">
+      <path d="M900 160 V690"/>
+      <path d="M1340 160 V690"/>
+    </g>
 
-  <g text-anchor="middle" font-size="36">
-    <text transform="translate(320 246) rotate(12)" y="-14">SYN</text>
-    <text transform="translate(320 358) rotate(-12)" y="-14">SYN-ACK</text>
-    <text transform="translate(320 496) rotate(12)" y="-14">ACK と TLS の開始</text>
-    <text transform="translate(320 608) rotate(-12)" y="-14">TLS の返事</text>
-    <text transform="translate(320 746) rotate(12)" y="-14">リクエスト</text>
-    <text transform="translate(320 858) rotate(-12)" y="-14">レスポンス</text>
-    <text transform="translate(1120 246) rotate(12)" y="-14">接続と TLS の開始</text>
-    <text transform="translate(1120 358) rotate(-12)" y="-14">接続と TLS の返事</text>
-    <text transform="translate(1120 496) rotate(12)" y="-14">リクエスト</text>
-    <text transform="translate(1120 608) rotate(-12)" y="-14">レスポンス</text>
-  </g>
+    <g stroke="#111" stroke-width="5" marker-end="url(#a)">
+      <path d="M904 200 L1334 292"/>
+      <path d="M1336 312 L906 404"/>
+      <path d="M904 450 L1334 542"/>
+      <path d="M1336 562 L906 654"/>
+    </g>
 
-  <g fill="none" stroke="#111" stroke-width="4">
-    <path d="M568 200 H584 V404 H568"/>
-    <path d="M568 450 H584 V654 H568"/>
-    <path d="M568 700 H584 V904 H568"/>
-    <path d="M1368 200 H1384 V404 H1368"/>
-    <path d="M1368 450 H1384 V654 H1368"/>
-  </g>
+    <g text-anchor="middle" font-size="36">
+      <text transform="translate(1120 246) rotate(12)" y="-14">接続と TLS の開始</text>
+      <text transform="translate(1120 358) rotate(-12)" y="-14">接続と TLS の返事</text>
+      <text transform="translate(1120 496) rotate(12)" y="-14">リクエスト</text>
+      <text transform="translate(1120 608) rotate(-12)" y="-14">レスポンス</text>
+    </g>
 
-  <g font-size="42" font-weight="bold">
-    <text x="604" y="298">接続</text>
-    <text x="604" y="338" font-size="34" font-weight="normal">1往復</text>
-    <text x="604" y="548">暗号化</text>
-    <text x="604" y="588" font-size="34" font-weight="normal">1往復</text>
-    <text x="604" y="798">頼む</text>
-    <text x="604" y="838" font-size="34" font-weight="normal">1往復</text>
-    <text x="1404" y="298">準備</text>
-    <text x="1404" y="338" font-size="34" font-weight="normal">1往復</text>
-    <text x="1404" y="548">頼む</text>
-    <text x="1404" y="588" font-size="34" font-weight="normal">1往復</text>
-  </g>
+    <g fill="none" stroke="#111" stroke-width="4">
+      <path d="M1368 200 H1384 V404 H1368"/>
+      <path d="M1368 450 H1384 V654 H1368"/>
+    </g>
 
-  <text x="320" y="1000" font-size="40" text-anchor="middle">返事まで 3往復</text>
-  <text x="1120" y="760" font-size="40" text-anchor="middle">返事まで 2往復</text>
+    <g font-size="42" font-weight="bold">
+      <text x="1404" y="298">準備</text>
+      <text x="1404" y="338" font-size="34" font-weight="normal">1往復</text>
+      <text x="1404" y="548">頼む</text>
+      <text x="1404" y="588" font-size="34" font-weight="normal">1往復</text>
+    </g>
+
+    <text x="1120" y="760" font-size="40" text-anchor="middle">返事まで 2往復</text>
+  </g>
 </svg>
