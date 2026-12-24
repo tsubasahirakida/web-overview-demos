@@ -38,16 +38,30 @@ curl -s -o /dev/null -w "@curl-format.txt" http://localhost:3000/
 
 ## 4. 失敗の見え方
 
-```bash
-curl -sS -o /dev/null https://no-such-host.invalid/   # 名前が引けない
-curl -sS -o /dev/null http://localhost:3999/          # 待っているプログラムがない
-curl -sS -o /dev/null https://localhost:3000/         # TLS を話さないサーバに https で打つ（server.ts を起動したまま）
-curl -sI https://example.com/no-such-page             # 無いパスは 404
-```
-
-`server.ts` を Ctrl+C で止めてから `node broken.ts` を起動すると、サーバ側の失敗を試せます。止めないと、3000番が使用中のため `EADDRINUSE` になります。
+`server.ts` を起動したまま、別のターミナルで打ちます。
 
 ```bash
-curl -sS http://localhost:3000/drop   # 何も返さずに切られる
-curl -sI http://localhost:3000/       # 500 が返る
+curl -sS -o /dev/null https://no-such-host.invalid/
+curl -sS -o /dev/null http://localhost:3999/
+curl -sS -o /dev/null https://localhost:3000/
+curl -sI https://example.com/no-such-page
 ```
+
+| 打つ先 | 見えるもの |
+| --- | --- |
+| `https://no-such-host.invalid/` | 名前が引けない |
+| `http://localhost:3999/` | 待っているプログラムがない |
+| `https://localhost:3000/` | TLS を話さないサーバに `https` で打った失敗 |
+| `https://example.com/no-such-page` | 無いパスは 404 |
+
+次に `server.ts` を Ctrl+C で止め、`node broken.ts` を起動してから打ちます。止めないと、3000番が使用中のため `EADDRINUSE` になります。
+
+```bash
+curl -sS http://localhost:3000/drop
+curl -sI http://localhost:3000/
+```
+
+| 打つ先 | 見えるもの |
+| --- | --- |
+| `/drop` | 何も返さずに切られる |
+| `/` | 500 が返る |
