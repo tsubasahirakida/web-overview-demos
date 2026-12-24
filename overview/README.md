@@ -42,9 +42,10 @@ curl -s -o /dev/null -w "@curl-format.txt" http://localhost:3000/
 curl -sS -o /dev/null https://no-such-host.invalid/   # 名前が引けない
 curl -sS -o /dev/null http://localhost:3999/          # 待っているプログラムがない
 curl -sS -o /dev/null https://localhost:3000/         # TLS を話さないサーバに https で打つ（server.ts を起動したまま）
+curl -sI https://example.com/no-such-page             # 無いパスは 404
 ```
 
-`server.ts` を Ctrl+C で止めてから `node broken.ts` を起動すると、サーバ側の失敗を試せます。
+`server.ts` を Ctrl+C で止めてから `node broken.ts` を起動すると、サーバ側の失敗を試せます。止めないと、3000番が使用中のため `EADDRINUSE` になります。
 
 ```bash
 curl -sS http://localhost:3000/drop   # 何も返さずに切られる
