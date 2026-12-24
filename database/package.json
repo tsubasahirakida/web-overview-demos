@@ -1,0 +1,16 @@
+{
+  "name": "database",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.2.0",
+    "hono": "5.0.5",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "8.23.1"
+  }
+}

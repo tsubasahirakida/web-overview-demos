@@ -21,6 +21,7 @@
   </g>
 
   <text x="40" y="180" font-size="40" font-weight="bold">クリック</text>
+  <rect x="500" y="104" width="320" height="48" fill="#fff"/>
   <text x="660" y="140" font-size="36" text-anchor="middle">「数える」を押す</text>
   <path d="M660 155 V232" stroke="#111" stroke-width="6" marker-end="url(#a)"/>
   <path d="M672 196 H1328" stroke="#111" stroke-width="5" stroke-dasharray="4 12"/>

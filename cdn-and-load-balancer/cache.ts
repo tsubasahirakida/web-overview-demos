@@ -49,11 +49,16 @@ createServer((req, res) => {
     (backendRes) => {
       const chunks: Buffer[] = []
       backendRes.on('data', (chunk: Buffer) => chunks.push(chunk))
+      // 本文の途中で切れたら、502 を返す
+      backendRes.on('close', () => {
+        if (!backendRes.complete && !res.headersSent) res.writeHead(502).end('bad gateway\n')
+      })
       backendRes.on('end', () => {
         const body = Buffer.concat(chunks)
         const control = backendRes.headers['cache-control'] ?? ''
         const maxAge = Number(/max-age=(\d+)/.exec(control)?.[1] ?? 0)
-        const shareable = !/no-store|no-cache|private/.test(control) && !backendRes.headers['set-cookie']
+        const shareable =
+          !/no-store|no-cache|private/.test(control) && !backendRes.headers['set-cookie'] && !req.headers.authorization
         if (req.method === 'GET' && backendRes.statusCode === 200 && maxAge > 0 && shareable) {
           cache.set(key, { headers: backendRes.headers, body, storedAt: Date.now(), maxAge })
         }
@@ -63,7 +68,8 @@ createServer((req, res) => {
     },
   )
   upstream.on('timeout', () => {
-    res.writeHead(504).end('gateway timeout\n')
+    if (res.headersSent) res.destroy()
+    else res.writeHead(504).end('gateway timeout\n')
     upstream.destroy()
   })
   upstream.on('error', (error) => {

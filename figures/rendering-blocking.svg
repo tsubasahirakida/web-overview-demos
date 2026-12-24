@@ -65,8 +65,8 @@
   <text x="870" y="970" font-size="34" text-anchor="middle">app.js を待つ</text>
   <rect x="1340" y="928" width="80" height="60" fill="#222"/>
   <text x="1436" y="970" font-size="34">実行</text>
-  <text x="470" y="1050" font-size="38" font-weight="bold">★表示</text>
-  <path d="M610 1036 H1340" stroke="#111" stroke-width="6"/>
+  <text x="612" y="1050" font-size="38" font-weight="bold">★表示</text>
+  <path d="M746 1036 H1340" stroke="#111" stroke-width="6"/>
   <rect x="820" y="1012" width="300" height="48" fill="#fff"/>
   <text x="970" y="1048" font-size="34" text-anchor="middle">見えている</text>
 

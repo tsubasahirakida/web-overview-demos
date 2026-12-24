@@ -34,10 +34,15 @@ createServer((req, res) => {
     (backendRes) => {
       res.writeHead(backendRes.statusCode ?? 502, backendRes.headers)
       backendRes.pipe(res)
+      // 本文の途中で切れたら、こちらの接続も切る
+      backendRes.on('close', () => {
+        if (!backendRes.complete) res.destroy()
+      })
     },
   )
   upstream.on('timeout', () => {
-    res.writeHead(504).end('gateway timeout\n')
+    if (res.headersSent) res.destroy()
+    else res.writeHead(504).end('gateway timeout\n')
     upstream.destroy()
   })
   upstream.on('error', (error) => {

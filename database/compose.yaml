@@ -1,0 +1,20 @@
+name: database
+
+services:
+  db:
+    image: postgres:19.0
+    environment:
+      POSTGRES_PASSWORD: demo-password
+      POSTGRES_DB: memo
+    ports:
+      - '127.0.0.1:5432:5432'
+    volumes:
+      - db-data:/var/lib/postgresql
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'postgres', '-d', 'memo']
+      interval: 1s
+      retries: 30
+
+volumes:
+  db-data:
