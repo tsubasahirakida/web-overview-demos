@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" fill="#111">
+  <rect width="1600" height="760" fill="#ffffff"/>
+
+  <g text-anchor="middle" font-size="52" font-weight="bold">
+    <text x="400" y="64">HTTP/2（TCP の上）</text>
+    <text x="1200" y="64">HTTP/3（QUIC の上）</text>
+  </g>
+
+  <g stroke="#111" stroke-width="5">
+    <rect x="30" y="100" width="740" height="630" rx="16" fill="#eeeeee"/>
+    <rect x="80" y="220" width="640" height="460" rx="14" fill="#ffffff" stroke-dasharray="18 8"/>
+    <rect x="130" y="340" width="540" height="290" rx="12" fill="#eeeeee"/>
+    <rect x="180" y="470" width="440" height="110" rx="10" fill="#cccccc"/>
+
+    <rect x="830" y="100" width="740" height="630" rx="16" fill="#eeeeee"/>
+    <rect x="880" y="220" width="640" height="460" rx="14" fill="#ffffff" stroke-dasharray="18 8"/>
+    <rect x="930" y="340" width="540" height="290" rx="12" fill="#eeeeee"/>
+    <rect x="980" y="470" width="440" height="110" rx="10" fill="#cccccc"/>
+  </g>
+
+  <g text-anchor="middle" font-size="48" font-weight="bold">
+    <text x="400" y="178">IP</text>
+    <text x="400" y="298">TCP</text>
+    <text x="400" y="418">TLS（暗号化）</text>
+    <text x="400" y="542">HTTP/2</text>
+
+    <text x="1200" y="178">IP</text>
+    <text x="1200" y="298">UDP</text>
+    <text x="1200" y="418">QUIC（暗号化込み）</text>
+    <text x="1200" y="542">HTTP/3</text>
+  </g>
+</svg>
