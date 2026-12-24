@@ -24,13 +24,15 @@ curl -s -o /dev/null -w "@../overview/curl-format.txt" https://example.com/
 
 ## 2. つながる、断られる、返ってこない
 
+`192.0.2.1` は説明用のアドレスで、相手がいません。打つのは1回にしてください。回線によっては、別のエラーになります。
+
 ```bash
 nc -vz example.com 443
 nc -vz localhost 3999
-nc -vz -G 3 example.com 81
+nc -vz -G 3 192.0.2.1 443
 ```
 
-見る所：順に `succeeded!`、すぐに `Connection refused`、数秒待ってからの失敗です。
+見る所：順に `succeeded!`、すぐに `Connection refused`、数秒待ってからの時間切れです。
 
 ## 3. HTTP/3 の知らせ
 

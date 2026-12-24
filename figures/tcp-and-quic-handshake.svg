@@ -11,10 +11,10 @@
   <g text-anchor="middle">
     <text x="360" y="68" font-size="52" font-weight="bold">TCP と TLS 1.3</text>
     <text x="1160" y="68" font-size="52" font-weight="bold">QUIC</text>
-    <text x="100" y="138" font-size="40">自分</text>
-    <text x="540" y="138" font-size="40">相手</text>
-    <text x="900" y="138" font-size="40">自分</text>
-    <text x="1340" y="138" font-size="40">相手</text>
+    <text x="120" y="138" font-size="40">クライアント</text>
+    <text x="540" y="138" font-size="40">サーバ</text>
+    <text x="920" y="138" font-size="40">クライアント</text>
+    <text x="1340" y="138" font-size="40">サーバ</text>
   </g>
 
   <g stroke="#111" stroke-width="4">
@@ -63,10 +63,12 @@
     <text x="604" y="338" font-size="34" font-weight="normal">1往復</text>
     <text x="604" y="548">暗号化</text>
     <text x="604" y="588" font-size="34" font-weight="normal">1往復</text>
-    <text x="604" y="808">頼む</text>
+    <text x="604" y="798">頼む</text>
+    <text x="604" y="838" font-size="34" font-weight="normal">1往復</text>
     <text x="1404" y="298">準備</text>
     <text x="1404" y="338" font-size="34" font-weight="normal">1往復</text>
-    <text x="1404" y="560">頼む</text>
+    <text x="1404" y="548">頼む</text>
+    <text x="1404" y="588" font-size="34" font-weight="normal">1往復</text>
   </g>
 
   <text x="320" y="1000" font-size="40" text-anchor="middle">返事まで 3往復</text>

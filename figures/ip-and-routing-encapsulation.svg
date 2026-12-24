@@ -12,5 +12,5 @@
   <rect x="150" y="350" width="1300" height="180" rx="12" fill="#dddddd" stroke="#111" stroke-width="5"/>
   <text x="190" y="418" font-size="52" font-weight="bold">HTTP のデータ</text>
   <text x="190" y="485" font-size="42" font-family="Menlo, monospace">GET /notes/1 …</text>
-  <text x="720" y="485" font-size="42">（相手のプログラムが読む）</text>
+  <text x="540" y="485" font-size="42">（相手のプログラムが読む）</text>
 </svg>

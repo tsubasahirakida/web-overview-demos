@@ -38,6 +38,7 @@ dig @1.1.1.1 www.github.com A
 curl -s "https://dns.google/resolve?name=cloudflare.com&type=HTTPS"
 dig @1.1.1.1 no-such-host.invalid A
 curl -sS -o /dev/null https://no-such-host.invalid/
+dig @1.1.1.1 no-such-name.example.com A
 ```
 
-見る所：順に、TTL の残り、CNAME、HTTPS レコード、`NXDOMAIN`、`curl: (6)` です。
+見る所：順に、TTL の残り、CNAME、HTTPS レコード、`NXDOMAIN`、`curl: (6)` です。最後は、存在しない名前でも `NOERROR` で `ANSWER: 0` が返る例です。
