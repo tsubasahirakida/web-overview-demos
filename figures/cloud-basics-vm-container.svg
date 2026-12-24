@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" fill="#111">
+  <rect width="1600" height="900" fill="#ffffff"/>
+
+  <g text-anchor="middle" font-size="56" font-weight="bold">
+    <text x="400" y="70">VM</text>
+    <text x="1200" y="70">コンテナ</text>
+  </g>
+
+  <g stroke="#111" stroke-width="4">
+    <rect x="30" y="760" width="740" height="110" rx="10" fill="#bbbbbb"/>
+    <rect x="30" y="630" width="740" height="110" rx="10" fill="#dddddd"/>
+    <rect x="30" y="100" width="360" height="510" rx="14" fill="#ffffff" stroke-dasharray="18 8"/>
+    <rect x="410" y="100" width="360" height="510" rx="14" fill="#ffffff" stroke-dasharray="18 8"/>
+    <rect x="50" y="480" width="320" height="110" rx="10" fill="#dddddd"/>
+    <rect x="430" y="480" width="320" height="110" rx="10" fill="#dddddd"/>
+    <rect x="50" y="350" width="320" height="110" rx="10" fill="#eeeeee"/>
+    <rect x="430" y="350" width="320" height="110" rx="10" fill="#eeeeee"/>
+    <rect x="50" y="220" width="320" height="110" rx="10" fill="#ffffff"/>
+    <rect x="430" y="220" width="320" height="110" rx="10" fill="#ffffff"/>
+
+    <rect x="830" y="760" width="740" height="110" rx="10" fill="#bbbbbb"/>
+    <rect x="830" y="630" width="740" height="110" rx="10" fill="#dddddd"/>
+    <rect x="830" y="100" width="360" height="510" rx="14" fill="#ffffff" stroke-dasharray="18 8"/>
+    <rect x="1210" y="100" width="360" height="510" rx="14" fill="#ffffff" stroke-dasharray="18 8"/>
+    <rect x="850" y="350" width="320" height="240" rx="10" fill="#eeeeee"/>
+    <rect x="1230" y="350" width="320" height="240" rx="10" fill="#eeeeee"/>
+    <rect x="850" y="220" width="320" height="110" rx="10" fill="#ffffff"/>
+    <rect x="1230" y="220" width="320" height="110" rx="10" fill="#ffffff"/>
+  </g>
+
+  <g text-anchor="middle" font-size="44" font-weight="bold">
+    <text x="210" y="170">VM 1</text>
+    <text x="590" y="170">VM 2</text>
+    <text x="210" y="290">アプリ</text>
+    <text x="590" y="290">アプリ</text>
+    <text x="210" y="420">実行環境</text>
+    <text x="590" y="420">実行環境</text>
+    <text x="210" y="550">ゲスト OS</text>
+    <text x="590" y="550">ゲスト OS</text>
+    <text x="400" y="700">仮想化（ハイパーバイザー）</text>
+    <text x="400" y="830">ハードウェア</text>
+
+    <text x="1010" y="170">コンテナ 1</text>
+    <text x="1390" y="170">コンテナ 2</text>
+    <text x="1010" y="290">アプリ</text>
+    <text x="1390" y="290">アプリ</text>
+    <text x="1010" y="450">実行環境と</text>
+    <text x="1010" y="510">必要なファイル</text>
+    <text x="1390" y="450">実行環境と</text>
+    <text x="1390" y="510">必要なファイル</text>
+    <text x="1200" y="700">ホストの OS（カーネルは1つ）</text>
+    <text x="1200" y="830">ハードウェア</text>
+  </g>
+</svg>

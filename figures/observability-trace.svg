@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" fill="#111">
+  <rect width="1600" height="480" fill="#ffffff"/>
+
+  <text x="40" y="70" font-size="52" font-weight="bold">1回のリクエストの内訳（時間は左から右へ）</text>
+
+  <g stroke="#111" stroke-width="4">
+    <rect x="40" y="120" width="1520" height="110" rx="8" fill="#eeeeee"/>
+    <rect x="40" y="250" width="1395" height="110" rx="8" fill="#bbbbbb"/>
+    <rect x="1435" y="250" width="125" height="110" rx="8" fill="#ffffff" stroke-dasharray="14 8"/>
+  </g>
+
+  <g font-size="48" font-weight="bold" text-anchor="middle">
+    <text x="800" y="192">アプリ全体　15.8 ms</text>
+    <text x="737" y="322">DB の問い合わせ　14.5 ms</text>
+  </g>
+  <text x="1497" y="320" font-size="36" font-weight="bold" text-anchor="middle">1.3</text>
+  <text x="1560" y="410" font-size="40" text-anchor="end">右の 1.3 ms はアプリ自身の処理</text>
+  <text x="40" y="410" font-size="40">幅は時間に比例</text>
+</svg>

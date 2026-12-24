@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" fill="#111">
+  <rect width="1600" height="1180" fill="#ffffff"/>
+
+  <text x="40" y="66" font-size="48" font-weight="bold">HTTP/1.1：1本の接続では1つずつ</text>
+  <text x="40" y="122" font-size="38">ブラウザは、同じ相手にふつう最大6本の接続を張る</text>
+
+  <g font-size="36">
+    <text x="40" y="196">接続1</text>
+    <text x="40" y="264">接続2</text>
+    <text x="40" y="332">接続3</text>
+    <text x="40" y="400">接続4</text>
+    <text x="40" y="468">接続5</text>
+    <text x="40" y="536">接続6</text>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="4">
+    <rect x="180" y="156" width="560" height="54"/>
+    <rect x="180" y="224" width="560" height="54"/>
+    <rect x="180" y="292" width="560" height="54"/>
+    <rect x="180" y="360" width="560" height="54"/>
+    <rect x="180" y="428" width="560" height="54"/>
+    <rect x="180" y="496" width="560" height="54"/>
+  </g>
+  <g font-size="36" text-anchor="middle">
+    <text x="460" y="196">リクエスト1</text>
+    <text x="460" y="264">リクエスト2</text>
+    <text x="460" y="332">リクエスト3</text>
+    <text x="460" y="400">リクエスト4</text>
+    <text x="460" y="468">リクエスト5</text>
+    <text x="460" y="536">リクエスト6</text>
+  </g>
+  <rect x="860" y="156" width="560" height="394" fill="none" stroke="#111" stroke-width="4" stroke-dasharray="14 10"/>
+  <g font-size="40" text-anchor="middle">
+    <text x="1140" y="300">リクエスト7、8、9 …</text>
+    <text x="1140" y="368">どれかの返事が</text>
+    <text x="1140" y="424">終わるまで順番待ち</text>
+  </g>
+
+  <path d="M40 610 H1560" stroke="#111" stroke-width="3"/>
+
+  <text x="40" y="690" font-size="48" font-weight="bold">HTTP/2：1本の接続に、同時に混ぜて流す</text>
+  <text x="40" y="746" font-size="38">番号は、どのリクエストの返事かを表す</text>
+  <rect x="180" y="790" width="1240" height="110" fill="none" stroke="#111" stroke-width="6"/>
+  <text x="40" y="858" font-size="36">接続1</text>
+  <g fill="#e8e8e8" stroke="#111" stroke-width="3">
+    <rect x="200" y="808" width="110" height="74"/>
+    <rect x="322" y="808" width="110" height="74"/>
+    <rect x="444" y="808" width="110" height="74"/>
+    <rect x="566" y="808" width="110" height="74"/>
+    <rect x="688" y="808" width="110" height="74"/>
+    <rect x="810" y="808" width="110" height="74"/>
+    <rect x="932" y="808" width="110" height="74"/>
+    <rect x="1054" y="808" width="110" height="74"/>
+    <rect x="1176" y="808" width="110" height="74"/>
+    <rect x="1298" y="808" width="110" height="74"/>
+  </g>
+  <g font-size="44" text-anchor="middle" font-weight="bold">
+    <text x="255" y="861">1</text>
+    <text x="377" y="861">2</text>
+    <text x="499" y="861">3</text>
+    <text x="621" y="861">4</text>
+    <text x="743" y="861">5</text>
+    <text x="865" y="861">6</text>
+    <text x="987" y="861">7</text>
+    <text x="1109" y="861">8</text>
+    <text x="1231" y="861">9</text>
+    <text x="1353" y="861">1</text>
+  </g>
+
+  <path d="M40 960 H1560" stroke="#111" stroke-width="3"/>
+  <text x="40" y="1040" font-size="48" font-weight="bold">HTTP/3：同じことを QUIC の上で行う</text>
+  <text x="40" y="1100" font-size="38">1つのパケットが抜けても、待たされるのはそのリクエストの流れだけ</text>
+</svg>

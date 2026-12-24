@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" fill="#111">
+  <rect width="1600" height="640" fill="#ffffff"/>
+  <defs>
+    <pattern id="h" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0 V16" stroke="#888" stroke-width="6"/>
+    </pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <g stroke="#999" stroke-width="3" stroke-dasharray="8 8">
+    <path d="M320 80 V470"/>
+    <path d="M660 80 V470"/>
+    <path d="M1340 80 V470"/>
+  </g>
+  <g font-size="36" text-anchor="middle">
+    <text x="320" y="62">0秒</text>
+    <text x="660" y="62">1秒</text>
+    <text x="1340" y="62">3秒</text>
+  </g>
+
+  <text x="40" y="180" font-size="40" font-weight="bold">クリック</text>
+  <text x="660" y="140" font-size="36" text-anchor="middle">「数える」を押す</text>
+  <path d="M660 155 V232" stroke="#111" stroke-width="6" marker-end="url(#a)"/>
+  <path d="M672 196 H1328" stroke="#111" stroke-width="5" stroke-dasharray="4 12"/>
+  <rect x="850" y="170" width="300" height="50" fill="#fff"/>
+  <text x="1000" y="208" font-size="36" text-anchor="middle">約2秒 待つ</text>
+
+  <text x="40" y="290" font-size="40" font-weight="bold">メイン</text>
+  <text x="40" y="340" font-size="40" font-weight="bold">スレッド</text>
+  <rect x="320" y="240" width="1020" height="130" fill="#222"/>
+  <text x="830" y="320" font-size="44" fill="#fff" text-anchor="middle">3秒かかる処理（ループ）</text>
+  <rect x="1340" y="240" width="200" height="130" fill="url(#h)" stroke="#111" stroke-width="4"/>
+  <rect x="1352" y="268" width="176" height="76" fill="#fff"/>
+  <text x="1440" y="300" font-size="30" text-anchor="middle">クリックの</text>
+  <text x="1440" y="336" font-size="30" text-anchor="middle">処理と描画</text>
+
+  <text x="40" y="440" font-size="40" font-weight="bold">タイマー</text>
+  <path d="M322 430 H1330" stroke="#111" stroke-width="5" stroke-dasharray="4 12"/>
+  <rect x="520" y="405" width="620" height="50" fill="#fff"/>
+  <text x="830" y="442" font-size="36" text-anchor="middle">100ミリ秒ごとの予定が動けない</text>
+
+  <text x="800" y="540" font-size="36" text-anchor="middle">1本の流れで1つずつ。長い処理が終わるまで、次の仕事は順番待ち</text>
+  <text x="800" y="600" font-size="32" text-anchor="middle">（デモの /busy で、処理の開始から約1秒後にクリックした場合）</text>
+</svg>

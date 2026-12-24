@@ -1,0 +1,12 @@
+{
+  "name": "web-overview-observability",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.2.0",
+    "hono": "5.0.5"
+  }
+}
