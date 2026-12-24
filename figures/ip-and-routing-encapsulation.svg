@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" fill="#111">
+  <rect width="1600" height="620" fill="#ffffff"/>
+
+  <rect x="30" y="30" width="1540" height="560" rx="16" fill="#eeeeee" stroke="#111" stroke-width="5"/>
+  <text x="70" y="98" font-size="52" font-weight="bold">IP のパケット</text>
+  <text x="70" y="158" font-size="42">送り主と宛先の IP アドレス（途中のルータが読む）</text>
+
+  <rect x="90" y="190" width="1420" height="370" rx="14" fill="#ffffff" stroke="#111" stroke-width="5" stroke-dasharray="18 8"/>
+  <text x="130" y="256" font-size="52" font-weight="bold">TCP</text>
+  <text x="130" y="316" font-size="42">送り主と宛先のポート番号、順番の番号（相手の機械が読む）</text>
+
+  <rect x="150" y="350" width="1300" height="180" rx="12" fill="#dddddd" stroke="#111" stroke-width="5"/>
+  <text x="190" y="418" font-size="52" font-weight="bold">HTTP のデータ</text>
+  <text x="190" y="485" font-size="42" font-family="Menlo, monospace">GET /notes/1 …</text>
+  <text x="720" y="485" font-size="42">（相手のプログラムが読む）</text>
+</svg>
